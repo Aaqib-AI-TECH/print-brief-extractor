@@ -1,0 +1,4 @@
+llama-cpp-python>=0.3.2
+pydantic>=2.6
+gradio>=4.0
+pdfplumber>=0.11

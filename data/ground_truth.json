@@ -1,0 +1,444 @@
+[
+  {
+    "id": "b01",
+    "brief_file": "b01.txt",
+    "fields": {
+      "job_type": "business_cards",
+      "product": "double-sided business cards",
+      "quantity": 500,
+      "size": "85x55mm",
+      "paper_stock": "silk",
+      "gsm": 350,
+      "finish": "matt lamination",
+      "colour_mode": "CMYK",
+      "deadline": "Friday 27th June",
+      "delivery": "collection",
+      "contact": "dave@brightspark.co.uk"
+    }
+  },
+  {
+    "id": "b02",
+    "brief_file": "b02.txt",
+    "fields": {
+      "job_type": "flyers",
+      "product": "A5 flyers single sided",
+      "quantity": 2500,
+      "size": "A5",
+      "paper_stock": "gloss",
+      "gsm": 170,
+      "finish": null,
+      "colour_mode": "CMYK",
+      "deadline": "10th July",
+      "delivery": "delivery",
+      "contact": "Priya 07700 900123"
+    }
+  },
+  {
+    "id": "b03",
+    "brief_file": "b03.txt",
+    "fields": {
+      "job_type": "brochure",
+      "product": "8-page A4 brochure folded to A5",
+      "quantity": 1000,
+      "size": "A4",
+      "paper_stock": "silk",
+      "gsm": 150,
+      "finish": "soft touch lamination",
+      "colour_mode": "CMYK",
+      "deadline": "end of month",
+      "delivery": "courier",
+      "contact": "sarah.m@designhive.com"
+    }
+  },
+  {
+    "id": "b04",
+    "brief_file": "b04.txt",
+    "fields": {
+      "job_type": "banner",
+      "product": "PVC banner with eyelets",
+      "quantity": 1,
+      "size": "3m x 1m",
+      "paper_stock": "PVC",
+      "gsm": null,
+      "finish": "eyelets",
+      "colour_mode": "CMYK",
+      "deadline": "next Wednesday",
+      "delivery": "collection",
+      "contact": "John 07800 123456"
+    }
+  },
+  {
+    "id": "b05",
+    "brief_file": "b05.txt",
+    "fields": {
+      "job_type": "business_cards",
+      "product": "business cards",
+      "quantity": 250,
+      "size": null,
+      "paper_stock": "uncoated",
+      "gsm": 300,
+      "finish": null,
+      "colour_mode": "Black and White",
+      "deadline": "asap",
+      "delivery": null,
+      "contact": "Mark"
+    }
+  },
+  {
+    "id": "b06",
+    "brief_file": "b06.txt",
+    "fields": {
+      "job_type": "flyers",
+      "product": "DL flyers double sided",
+      "quantity": 5000,
+      "size": "DL",
+      "paper_stock": "gloss",
+      "gsm": 130,
+      "finish": "spot UV",
+      "colour_mode": "Pantone",
+      "deadline": "3rd August",
+      "delivery": "delivery to two addresses",
+      "contact": "print@redrocket.io"
+    }
+  },
+  {
+    "id": "b07",
+    "brief_file": "b07.txt",
+    "fields": {
+      "job_type": "brochure",
+      "product": "16-page saddle stitched A4 brochure",
+      "quantity": 250,
+      "size": "A4",
+      "paper_stock": "silk",
+      "gsm": 170,
+      "finish": "gloss lamination",
+      "colour_mode": "CMYK",
+      "deadline": "18 July",
+      "delivery": "collection",
+      "contact": "tom@apexmarketing.com"
+    }
+  },
+  {
+    "id": "b08",
+    "brief_file": "b08.txt",
+    "fields": {
+      "job_type": "banner",
+      "product": "roller banner / pull up banner",
+      "quantity": 1,
+      "size": "850mm x 2m",
+      "paper_stock": null,
+      "gsm": null,
+      "finish": "premium cassette",
+      "colour_mode": "CMYK",
+      "deadline": "tomorrow",
+      "delivery": "collection",
+      "contact": "Lisa 02890 123456"
+    }
+  },
+  {
+    "id": "b09",
+    "brief_file": "b09.txt",
+    "fields": {
+      "job_type": "business_cards",
+      "product": "double-sided business cards with rounded corners",
+      "quantity": 1000,
+      "size": "standard",
+      "paper_stock": null,
+      "gsm": 400,
+      "finish": "matt lamination",
+      "colour_mode": "CMYK",
+      "deadline": "5th September",
+      "delivery": "post",
+      "contact": "aisha@nova-tech.co.uk"
+    }
+  },
+  {
+    "id": "b10",
+    "brief_file": "b10.txt",
+    "fields": {
+      "job_type": "flyers",
+      "product": "A6 leaflets single sided",
+      "quantity": 10000,
+      "size": "A6",
+      "paper_stock": "silk",
+      "gsm": 250,
+      "finish": "matt lamination",
+      "colour_mode": "CMYK",
+      "deadline": "mid August",
+      "delivery": "standard delivery",
+      "contact": "greg@flyerfast.com"
+    }
+  },
+  {
+    "id": "b11",
+    "brief_file": "b11.txt",
+    "fields": {
+      "job_type": "brochure",
+      "product": "tri-fold A4 to DL brochure",
+      "quantity": 500,
+      "size": "A4",
+      "paper_stock": "gloss",
+      "gsm": 170,
+      "finish": "gloss lamination",
+      "colour_mode": "CMYK",
+      "deadline": "22 July",
+      "delivery": "delivery",
+      "contact": "Niamh 07911 223344"
+    }
+  },
+  {
+    "id": "b12",
+    "brief_file": "b12.txt",
+    "fields": {
+      "job_type": "banner",
+      "product": "mesh banner",
+      "quantity": 1,
+      "size": "6m x 3m",
+      "paper_stock": "mesh",
+      "gsm": null,
+      "finish": "hemmed edges and eyelets",
+      "colour_mode": "CMYK",
+      "deadline": "30 July",
+      "delivery": "courier",
+      "contact": "Paddy 07000 111222"
+    }
+  },
+  {
+    "id": "b13",
+    "brief_file": "b13.txt",
+    "fields": {
+      "job_type": "business_cards",
+      "product": "luxury double-sided business cards",
+      "quantity": 500,
+      "size": "85x55mm",
+      "paper_stock": null,
+      "gsm": 700,
+      "finish": "spot UV and soft touch lamination",
+      "colour_mode": "CMYK",
+      "deadline": "Friday",
+      "delivery": "collection",
+      "contact": "mike@luxprint.com"
+    }
+  },
+  {
+    "id": "b14",
+    "brief_file": "b14.txt",
+    "fields": {
+      "job_type": "flyers",
+      "product": "A5 flyers double sided",
+      "quantity": 1000,
+      "size": "A5",
+      "paper_stock": "silk",
+      "gsm": 170,
+      "finish": "none",
+      "colour_mode": "CMYK",
+      "deadline": "next Monday",
+      "delivery": "standard delivery",
+      "contact": "k.bell@events.org"
+    }
+  },
+  {
+    "id": "b15",
+    "brief_file": "b15.txt",
+    "fields": {
+      "job_type": "brochure",
+      "product": "48-page perfect bound A5 brochure",
+      "quantity": 2000,
+      "size": "A5",
+      "paper_stock": "silk",
+      "gsm": 130,
+      "finish": "matt lamination and spot UV",
+      "colour_mode": "CMYK",
+      "deadline": "15 August",
+      "delivery": "delivery",
+      "contact": "eoin@premiumprint.ie"
+    }
+  },
+  {
+    "id": "b16",
+    "brief_file": "b16.txt",
+    "fields": {
+      "job_type": "banner",
+      "product": "vinyl banner with pole pockets",
+      "quantity": 1,
+      "size": "2m x 0.8m",
+      "paper_stock": "vinyl",
+      "gsm": null,
+      "finish": "pole pockets",
+      "colour_mode": "CMYK",
+      "deadline": "Thursday",
+      "delivery": "collection",
+      "contact": "Rachel 07555 666777"
+    }
+  },
+  {
+    "id": "b17",
+    "brief_file": "b17.txt",
+    "fields": {
+      "job_type": "business_cards",
+      "product": "single-sided business cards",
+      "quantity": 100,
+      "size": "standard",
+      "paper_stock": null,
+      "gsm": 350,
+      "finish": null,
+      "colour_mode": "CMYK",
+      "deadline": "whenever",
+      "delivery": null,
+      "contact": "tom@startup.co"
+    }
+  },
+  {
+    "id": "b18",
+    "brief_file": "b18.txt",
+    "fields": {
+      "job_type": "flyers",
+      "product": "A4 flyers single sided",
+      "quantity": 750,
+      "size": "A4",
+      "paper_stock": "uncoated",
+      "gsm": 120,
+      "finish": null,
+      "colour_mode": "Black and White",
+      "deadline": "end of week",
+      "delivery": "standard delivery",
+      "contact": "reception@firm.com"
+    }
+  },
+  {
+    "id": "b19",
+    "brief_file": "b19.txt",
+    "fields": {
+      "job_type": "brochure",
+      "product": "24-page A4 prospectus brochure",
+      "quantity": 300,
+      "size": "A4",
+      "paper_stock": "silk",
+      "gsm": 150,
+      "finish": "matt lamination",
+      "colour_mode": "CMYK",
+      "deadline": "12 August",
+      "delivery": "delivery",
+      "contact": "j.doyle@corp.com"
+    }
+  },
+  {
+    "id": "b20",
+    "brief_file": "b20.txt",
+    "fields": {
+      "job_type": "banner",
+      "product": "PVC banner with reinforced edges",
+      "quantity": 2,
+      "size": "4m x 1.5m",
+      "paper_stock": "PVC",
+      "gsm": null,
+      "finish": "eyelets and reinforced edges",
+      "colour_mode": "CMYK",
+      "deadline": "28 July",
+      "delivery": "courier",
+      "contact": "events@bigshow.com"
+    }
+  },
+  {
+    "id": "b21",
+    "brief_file": "b21.txt",
+    "fields": {
+      "job_type": "business_cards",
+      "product": "business cards, two sets",
+      "quantity": 500,
+      "size": "standard",
+      "paper_stock": "silk",
+      "gsm": 350,
+      "finish": "matt lamination",
+      "colour_mode": "CMYK",
+      "deadline": "Wed",
+      "delivery": "collection",
+      "contact": "hr@company.com"
+    }
+  },
+  {
+    "id": "b22",
+    "brief_file": "b22.txt",
+    "fields": {
+      "job_type": "flyers",
+      "product": "DL flyers double sided",
+      "quantity": 3000,
+      "size": "DL",
+      "paper_stock": "gloss",
+      "gsm": 150,
+      "finish": "gloss lamination",
+      "colour_mode": "CMYK",
+      "deadline": "8 July",
+      "delivery": "next-day courier",
+      "contact": "paul@quickprint.com"
+    }
+  },
+  {
+    "id": "b23",
+    "brief_file": "b23.txt",
+    "fields": {
+      "job_type": "other",
+      "product": "A2 posters",
+      "quantity": 50,
+      "size": "A2",
+      "paper_stock": "gloss",
+      "gsm": 200,
+      "finish": null,
+      "colour_mode": "CMYK",
+      "deadline": "Friday",
+      "delivery": "collection",
+      "contact": "gig@venue.com"
+    }
+  },
+  {
+    "id": "b24",
+    "brief_file": "b24.txt",
+    "fields": {
+      "job_type": "other",
+      "product": "round stickers",
+      "quantity": 1000,
+      "size": "50mm diameter",
+      "paper_stock": "vinyl",
+      "gsm": null,
+      "finish": "kiss cut",
+      "colour_mode": "CMYK",
+      "deadline": "20 July",
+      "delivery": "delivery",
+      "contact": "orders@brandco.com"
+    }
+  },
+  {
+    "id": "b25",
+    "brief_file": "b25.txt",
+    "fields": {
+      "job_type": "business_cards",
+      "product": "double-sided business cards",
+      "quantity": 350,
+      "size": "85x55mm",
+      "paper_stock": null,
+      "gsm": 400,
+      "finish": "soft touch lamination",
+      "colour_mode": "CMYK",
+      "deadline": "14th of July",
+      "delivery": "courier",
+      "contact": "bernie@oldtownlaw.co.uk"
+    }
+  },
+  {
+    "id": "b26",
+    "brief_file": "b26.txt",
+    "fields": {
+      "job_type": "banner",
+      "product": "fabric banner",
+      "quantity": 1,
+      "size": "3m x 2m",
+      "paper_stock": "fabric",
+      "gsm": null,
+      "finish": "hemmed with pole pockets",
+      "colour_mode": "CMYK",
+      "deadline": "25 July",
+      "delivery": "delivery",
+      "contact": "design@makers.co"
+    }
+  }
+]
